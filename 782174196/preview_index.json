@@ -1,7 +1,7 @@
 {
   "qq_number": "3565849192",
   "group_number": "782174196",
-  "updated_at": "2026-11-12T04:40:58+00:00",
+  "updated_at": "2026-11-18T15:47:23+00:00",
   "skins": [
     {
       "name": "阿月肥源93",
@@ -88,6 +88,13 @@
       "thumb": "阿月肥源120.bdi_py_26_light_thumb.png",
       "full": "阿月肥源120.bdi_py_26_light_thumb.png",
       "file_id": "5e45d51c8b4825714f9d901a8718b470"
+    },
+    {
+      "name": "阿月肥源20",
+      "file": "阿月肥源120.bds",
+      "thumb": "阿月肥源120.bds_py_26_light_thumb.png",
+      "full": "阿月肥源120.bds_py_26_light_thumb.png",
+      "file_id": "b339342bc7085f296f988daba5b5748c"
     }
   ]
 }
